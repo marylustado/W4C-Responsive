@@ -1,5 +1,4 @@
 
-/* COLOR PALETTE */
 
 :root {
     --color-primary: #30251F;
@@ -7,8 +6,6 @@
     --color-accent: #B77B4B;
     --color-white: #FFFFFF;
 }
-
-/* GLOBAL STYLES */
 
 * {
     box-sizing: border-box;
@@ -51,7 +48,6 @@ p {
 }
 
 
-/* MOBILE HEADER */
 
 .site-header {
     background-color: var(--color-primary);
@@ -76,13 +72,9 @@ p {
     color: var(--color-accent);
 }
 
-/* Hide navigation on mobile */
-
 .site-nav {
     display: none;
 }
-
-/* Hamburger icon */
 
 .hamburger {
     display: flex;
@@ -100,7 +92,6 @@ p {
 }
 
 
-/* MOBILE HERO */
 
 .hero {
     background-color: var(--color-secondary);
@@ -160,8 +151,6 @@ p {
 }
 
 
-/* MOBILE FEATURES */
-
 .features {
     padding: 50px 0;
     background-color: var(--color-white);
@@ -205,8 +194,6 @@ p {
 }
 
 
-/* MOBILE TESTIMONIAL */
-
 .testimonial {
     background-color: var(--color-primary);
     color: var(--color-white);
@@ -244,8 +231,6 @@ p {
 }
 
 
-/* MOBILE FOOTER */
-
 .site-footer {
     background-color: var(--color-secondary);
     color: var(--color-primary);
@@ -281,8 +266,6 @@ p {
     text-decoration: underline;
 }
 
-
-/* TABLET STYLES */
 
 @media (min-width: 768px) {
 
@@ -343,8 +326,6 @@ p {
 
 
 
-/* TABLET CONTENT STYLES */
-
 @media (min-width: 768px) {
 
     /* Tablet features */
@@ -388,8 +369,6 @@ p {
 
 
 
-/* DESKTOP HEADER AND HERO */
-
 @media (min-width: 1024px) {
 
     .header-inner {
@@ -431,8 +410,6 @@ p {
 }
 
 
-/* DESKTOP CONTENT STYLES */
-
 @media (min-width: 1024px) {
 
     .features {
@@ -469,4 +446,13 @@ p {
         padding: 35px 0;
     }
 
+}
+
+a:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+.site-nav a {
+    transition: color 0.2s ease;
 }
