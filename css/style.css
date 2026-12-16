@@ -242,3 +242,41 @@ p {
     font-size: 14px;
     margin-bottom: 0;
 }
+
+
+/* MOBILE FOOTER */
+
+.site-footer {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 30px 0;
+}
+
+.footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.footer-inner p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-links a {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
