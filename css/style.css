@@ -1,0 +1,51 @@
+
+/* COLOR PALETTE */
+
+:root {
+    --color-primary: #30251F;
+    --color-secondary: #F5EFE6;
+    --color-accent: #B77B4B;
+    --color-white: #FFFFFF;
+}
+
+/* GLOBAL STYLES */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'PT Sans', sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-primary);
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
