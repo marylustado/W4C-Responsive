@@ -93,3 +93,63 @@ p {
     background-color: var(--color-white);
     border-radius: 2px;
 }
+
+
+/* MOBILE HERO */
+
+.hero {
+    background-color: var(--color-secondary);
+    padding: 40px 0;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+}
+
+.hero-image {
+    min-height: 280px;
+    background-color: var(--color-accent);
+    background-image: url("https://instacuppastore.com/cdn/shop/articles/blog-easy-coffee-recipe-at-home-cover_ce3809b1-35ce-4721-b2df-d8fc77e8ce20.jpg?v=1794190178&width=1100");
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
