@@ -340,3 +340,48 @@ p {
     }
 
 }
+
+
+
+/* TABLET CONTENT STYLES */
+
+@media (min-width: 768px) {
+
+    /* Tablet features */
+
+    .features {
+        padding: 60px 0;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .feature-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .features h2 {
+        font-size: 36px;
+    }
+
+    /* Tablet testimonial */
+
+    .testimonial {
+        padding: 60px 0;
+    }
+
+    .testimonial blockquote {
+        font-size: 28px;
+    }
+
+    /* Tablet footer */
+
+    .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+
+}
