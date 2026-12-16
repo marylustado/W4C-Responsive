@@ -280,3 +280,63 @@ p {
 .social-links a:hover {
     text-decoration: underline;
 }
+
+
+/* TABLET STYLES */
+
+@media (min-width: 768px) {
+
+    /* Tablet header */
+
+    .header-inner {
+        min-height: 85px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .site-nav {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .site-nav a {
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .site-nav a:hover {
+        color: var(--color-accent);
+    }
+
+    /* Tablet hero */
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 35px;
+    }
+
+    .hero-content {
+        text-align: left;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        min-height: 350px;
+    }
+
+}
