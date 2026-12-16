@@ -203,3 +203,42 @@ p {
     font-size: 16px;
     margin-bottom: 0;
 }
+
+
+/* MOBILE TESTIMONIAL */
+
+.testimonial {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 50px 0;
+    text-align: center;
+}
+
+.testimonial-inner {
+    max-width: 800px;
+}
+
+.quote-mark {
+    display: block;
+    color: var(--color-accent);
+    font-size: 100px;
+    line-height: 0.8;
+}
+
+.testimonial blockquote {
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 20px 0 25px;
+}
+
+.customer-name {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.customer-title {
+    font-size: 14px;
+    margin-bottom: 0;
+}
