@@ -153,8 +153,53 @@ p {
 .hero-image {
     min-height: 280px;
     background-color: var(--color-accent);
-    background-image: url("../images/coffee.jpg");
+    background-image: url("https://instacuppastore.com/cdn/shop/articles/blog-easy-coffee-recipe-at-home-cover_ce3809b1-35ce-4721-b2df-d8fc77e8ce20.jpg?v=1794190178&width=1100");
     background-size: cover;
     background-position: center;
     border-radius: 8px;
+}
+
+
+/* MOBILE FEATURES */
+
+.features {
+    padding: 50px 0;
+    background-color: var(--color-white);
+}
+
+.features h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: var(--color-secondary);
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.feature-icon {
+    width: 55px;
+    height: 55px;
+    color: var(--color-accent);
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 16px;
+    margin-bottom: 0;
 }
