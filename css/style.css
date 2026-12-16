@@ -385,3 +385,47 @@ p {
     }
 
 }
+
+
+
+/* DESKTOP HEADER AND HERO */
+
+@media (min-width: 1024px) {
+
+    .header-inner {
+        min-height: 90px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .site-nav {
+        gap: 35px;
+    }
+
+    .hero {
+        padding: 80px 0;
+    }
+
+    .hero-inner {
+        gap: 60px;
+    }
+
+    .hero h1 {
+        font-size: 68px;
+    }
+
+    .hero-description {
+        font-size: 20px;
+    }
+
+    .hero-image {
+        min-height: 450px;
+    }
+
+    .button {
+        padding: 16px 30px;
+    }
+
+}
