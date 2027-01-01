@@ -457,7 +457,7 @@ a:focus-visible {
     transition: color 0.2s ease;
 }
 
-/* TRANSITION 1 - BUTTON HOVER */
+/* BUTTON HOVER */
 
 .button {
     transition: background-color 0.3s ease,
@@ -475,7 +475,7 @@ a:focus-visible {
     transform: scale(0.95);
 }
 
-/* TRANSITION 2 - NAVIGATION UNDERLINE */
+/*NAVIGATION UNDERLINE */
 
 .site-nav a {
     transition: color 0.3s ease;
@@ -499,7 +499,7 @@ a:focus-visible {
     transform: scaleX(1);
 }
 
-/* TRANSITION 3 - FEATURE CARD HOVER */
+/*FEATURE CARD HOVER */
 
 .feature-card {
     transition: transform 0.3s ease,
@@ -509,4 +509,62 @@ a:focus-visible {
 .feature-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeInUp 1s ease-out both;
+}
+
+/* KEYFRAME 2 - FLOATING IMAGE */
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.hero-image {
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* KEYFRAME 3 - PULSING QUOTE */
+
+@keyframes pulseQuote {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.quote-mark {
+    animation: pulseQuote 3s ease-in-out infinite;
 }
