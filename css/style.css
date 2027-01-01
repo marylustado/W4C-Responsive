@@ -456,3 +456,57 @@ a:focus-visible {
 .site-nav a {
     transition: color 0.2s ease;
 }
+
+/* TRANSITION 1 - BUTTON HOVER */
+
+.button {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    transform: scale(1.05);
+}
+
+.button:active {
+    transform: scale(0.95);
+}
+
+/* TRANSITION 2 - NAVIGATION UNDERLINE */
+
+.site-nav a {
+    transition: color 0.3s ease;
+}
+
+.site-nav a::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background-color: var(--color-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.site-nav a:hover {
+    color: var(--color-accent);
+}
+
+.site-nav a:hover::after {
+    transform: scaleX(1);
+}
+
+/* TRANSITION 3 - FEATURE CARD HOVER */
+
+.feature-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
