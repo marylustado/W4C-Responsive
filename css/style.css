@@ -568,3 +568,18 @@ a:focus-visible {
 .quote-mark {
     animation: pulseQuote 3s ease-in-out infinite;
 }
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
